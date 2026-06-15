@@ -1,0 +1,247 @@
+<!DOCTYPE HTML>
+<!--
+	Astral by HTML5 UP
+	html5up.net | @ajlkn
+	Customized for Carl Finley Ballo-allo
+-->
+<html>
+	<head>
+		<title>Carl Finley Ballo-allo | Information Technology</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+
+		<style>
+			/* ── About Grid ── */
+			.about-grid {
+				display: grid;
+				grid-template-columns: 1fr 1fr;
+				gap: 2rem;
+				margin-top: 1.5rem;
+			}
+
+			@media (max-width: 736px) {
+				.about-grid { grid-template-columns: 1fr; }
+			}
+
+			.about-block {
+				background: rgba(255,255,255,0.04);
+				border: 1px solid rgba(255,255,255,0.12);
+				border-radius: 8px;
+				padding: 1.4rem 1.6rem;
+			}
+
+			.about-block h3 {
+				font-size: 0.78rem;
+				font-weight: 700;
+				letter-spacing: 0.12em;
+				text-transform: uppercase;
+				color: #000 !important;
+				margin: 0 0 0.9rem 0;
+			}
+
+			.about-block p {
+				font-size: 0.92rem;
+				color: #000 !important;
+				line-height: 1.7;
+				margin: 0;
+			}
+
+			/* ── Certification Image Grid ── */
+			.cert-img-grid {
+				display: grid;
+				grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+				gap: 1.5rem;
+				margin-top: 1.5rem;
+			}
+
+			.cert-img-card {
+				background: rgba(255,255,255,0.04);
+				border: 1px solid rgba(255,255,255,0.12);
+				border-radius: 10px;
+				overflow: hidden;
+				transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+			}
+
+			.cert-img-card:hover {
+				transform: translateY(-4px);
+				border-color: rgba(99,179,237,0.55);
+				box-shadow: 0 8px 24px rgba(0,0,0,0.35);
+			}
+
+			.cert-img-card img {
+				width: 100%;
+				height: 200px;
+				object-fit: cover;
+				display: block;
+				transition: opacity 0.2s ease;
+			}
+
+			.cert-img-card img:hover {
+				opacity: 0.88;
+			}
+
+			/* ── Nav Tooltip Fix ── */
+			#nav a span {
+				background: #eee !important;
+				color: #111 !important;
+			}
+
+			#nav a span:after {
+				border-top: solid 0.6em #eee !important;
+			}
+		</style>
+	</head>
+
+	<body class="is-preload">
+
+		<div id="wrapper">
+
+			<nav id="nav">
+				<a href="#home" class="icon solid fa-home"><span>Home</span></a>
+				<a href="#about" class="icon solid fa-user"><span>About</span></a>
+				<a href="#certifications" class="icon solid fa-certificate"><span>Certifications</span></a>
+				<a href="#contact" class="icon solid fa-envelope"><span>Contact</span></a>
+			</nav>
+
+			<div id="main">
+
+				<!-- Home -->
+				<article id="home" class="panel intro">
+					<header>
+						<h1>Carl Finley Ballo-allo</h1>
+						<p>Information Technology Professional</p>
+					</header>
+					<a href="#about" class="jumplink pic">
+						<span class="arrow icon solid fa-chevron-right"><span>About Me</span></span>
+						<img src="images/me.png" alt="Carl Finley Ballo-allo" />
+					</a>
+				</article>
+
+				<!-- About Me -->
+				<article id="about" class="panel">
+					<header><h2>About Me</h2></header>
+
+					<p>
+						Hi, I'm <strong>Carl Finley Ballo-allo</strong> — an Information Technology graduate from <strong>Holy Cross of Davao City</strong>
+						with a deep passion for technology and a drive to turn complex problems into clean, practical solutions.
+						I thrive at the intersection of code and hardware, equally comfortable building a PC from scratch as I am
+						crafting interactive web experiences with JavaScript. If there's a tech challenge on the table, I'm the kind of person who leans in.
+					</p>
+
+					<div class="about-grid">
+
+						<div class="about-block">
+							<h3>Technical Skills</h3>
+							<p>
+								My core strength is JavaScript development, where I work at an intermediate level building dynamic,
+								responsive web applications. Beyond code, I have hands-on experience assembling and maintaining personal computers,
+								diagnosing hardware faults, and setting up systems from the ground up — skills that give me a well-rounded
+								understanding of technology that most developers simply don't have.
+							</p>
+						</div>
+
+						<div class="about-block">
+							<h3>Soft Skills</h3>
+							<p>
+								Technology is only as good as the person behind it. I bring strong communication and problem-solving instincts
+								to every project — staying calm under pressure, paying close attention to detail, and adapting quickly when
+								the situation demands it. I'm self-driven, dependable, and genuinely invested in getting things right the first time.
+							</p>
+						</div>
+
+						<div class="about-block">
+							<h3>Beyond the Screen</h3>
+							<p>
+								When I'm not in front of a keyboard, you'll find me out on the open road on my motorcycle, pushing my limits
+								on a hiking trail, or setting up camp under the stars. I also unwind with video games — which, honestly,
+								have sharpened my strategic thinking more than I'd like to admit. Life outside tech keeps me grounded,
+								curious, and ready for whatever comes next.
+							</p>
+						</div>
+
+						<div class="about-block">
+							<h3>Where I'm Headed</h3>
+							<p>
+								My goal is simple: to become exceptional at what I do and make an impact that reaches beyond borders.
+								I'm actively working toward international opportunities and building the skills to thrive as a remote IT
+								professional or virtual assistant on a global stage. The world is big — and I intend to make my mark on it.
+							</p>
+						</div>
+
+					</div>
+				</article>
+
+				<!-- Certifications -->
+				<article id="certifications" class="panel">
+					<header><h2>Certifications</h2></header>
+					<p>A collection of certifications I've earned on my journey through Information Technology.</p>
+
+					<div class="cert-img-grid">
+						<div class="cert-img-card">
+							<img src="images/Cert1.jpg" alt="Certification 1" />
+						</div>
+						<div class="cert-img-card">
+							<img src="images/Cert2.jpg" alt="Certification 2" />
+						</div>
+						<div class="cert-img-card">
+							<img src="images/Cert3.jpg" alt="Certification 3" />
+						</div>
+						<div class="cert-img-card">
+							<img src="images/Cert4.jpg" alt="Certification 4" />
+						</div>
+						<div class="cert-img-card">
+							<img src="images/Cert5.jpg" alt="Certification 5" />
+						</div>
+						<div class="cert-img-card">
+							<img src="images/Cert6.jpg" alt="Certification 6" />
+						</div>
+					</div>
+				</article>
+
+				<!-- Contact -->
+				<article id="contact" class="panel">
+					<header><h2>Contact Me</h2></header>
+					<form action="#" method="post">
+						<div>
+							<div class="row">
+								<div class="col-6 col-12-medium">
+									<input type="text" name="name" placeholder="Name" />
+								</div>
+								<div class="col-6 col-12-medium">
+									<input type="text" name="email" placeholder="Email" />
+								</div>
+								<div class="col-12">
+									<input type="text" name="subject" placeholder="Subject" />
+								</div>
+								<div class="col-12">
+									<textarea name="message" placeholder="Message" rows="6"></textarea>
+								</div>
+								<div class="col-12">
+									<input type="submit" value="Send Message" />
+								</div>
+							</div>
+						</div>
+					</form>
+				</article>
+
+			</div>
+
+			<div id="footer">
+				<ul class="copyright">
+					<li>&copy; Carl Finley Ballo-allo.</li>
+					<li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
+				</ul>
+			</div>
+
+		</div>
+
+		<script src="assets/js/jquery.min.js"></script>
+		<script src="assets/js/browser.min.js"></script>
+		<script src="assets/js/breakpoints.min.js"></script>
+		<script src="assets/js/util.js"></script>
+		<script src="assets/js/main.js"></script>
+
+	</body>
+</html>
